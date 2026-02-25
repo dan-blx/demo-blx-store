@@ -1,0 +1,16 @@
+# Data files
+*.csv
+
+# Claude
+.claude/
+
+# Python scripts (not part of the website)
+*.py
+__pycache__/
+
+# Brand guide PDF
+*.pdf
+
+# Environment / secrets
+.env
+.env.*
